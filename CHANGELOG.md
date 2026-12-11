@@ -1,10 +1,17 @@
 # Changelog
 All notable changes and additions to this project will be documented here.
 
+## v0.5 - 2026/12/10
+### Added
+- Road circuits until 1925
+### Total Features
+- 181 Circuits
+- 25 Routes
+
 ## v0.4 - 2025/12/27
 ### Added
 - Road circuits until 1915
-- Pikes Peak International Hillclimb
+- Pikes Peak International Hill Climb
 ### Fixed
 - Incorrect pit straight location for Las Vegas Strip Circuit
 - Folder structure
@@ -27,7 +34,7 @@ All notable changes and additions to this project will be documented here.
 ## v0.1 - 2025/12/23
 ### Added
 - All F1 circuits from history
-- All Initial D touges
+- All Initial D touge
 - A few historical races, such as the Gordon Bennett Cups
 
 
